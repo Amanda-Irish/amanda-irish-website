@@ -160,3 +160,116 @@ main > ul {
     margin-bottom: 1.75rem;
   }
 }
+
+/* Content pages */
+.subhead {
+  margin: 0 auto 2rem;
+  color: #cfcfcf;
+  font-size: clamp(1rem, 2vw, 1.15rem);
+  text-align: center;
+  letter-spacing: 0.02em;
+}
+
+.content {
+  max-width: 760px;
+  margin: 0 auto;
+  color: #ededed;
+  font-size: clamp(1.05rem, 2vw, 1.15rem);
+}
+
+.content h3 {
+  margin: 2.5rem 0 0.75rem;
+  font-size: clamp(1.3rem, 3vw, 1.6rem);
+  font-weight: 600;
+  border-bottom: 1px solid #484848;
+  padding-bottom: 0.35rem;
+}
+
+.content h4 {
+  margin: 1.5rem 0 0.25rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.content p {
+  margin: 0 0 1rem;
+}
+
+.content a {
+  color: #ffcd00;
+}
+
+.content ul,
+.content ol {
+  padding-left: 1.4rem;
+}
+
+.content li + li {
+  margin-top: 0.6rem;
+}
+
+.director {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.director img {
+  flex: 0 0 auto;
+  width: clamp(7rem, 22vw, 11rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.title-block {
+  margin: 0;
+  line-height: 1.5;
+}
+
+.title-block strong {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-size: 1.15rem;
+}
+
+.plain-list {
+  padding-left: 0 !important;
+  list-style: none;
+}
+
+.item-meta {
+  display: block;
+  color: #bdbdbd;
+  font-size: 0.95rem;
+}
+
+.site-footer {
+  padding: 2rem 1.5rem;
+  background: #090909;
+  color: #bdbdbd;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+.site-footer p {
+  max-width: 760px;
+  margin: 0.35rem auto;
+}
+
+.site-footer a {
+  color: #ffcd00;
+}
+
+.site-footer .fine {
+  margin-top: 1rem;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 560px) {
+  .director {
+    flex-direction: column;
+    text-align: center;
+  }
+}

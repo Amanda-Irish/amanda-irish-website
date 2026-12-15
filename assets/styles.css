@@ -12,7 +12,7 @@
 body {
   min-width: 320px;
   margin: 0;
-  background: #202020;
+  background: #181818 url("hex.svg") repeat;
   line-height: 1.6;
 }
 
@@ -70,10 +70,12 @@ body {
 }
 
 main {
-  width: min(100% - 2rem, 900px);
+  width: min(100% - 2rem, 980px);
   min-height: 50vh;
   margin: 0 auto;
-  padding: 3rem 0 4rem;
+  padding: 3rem clamp(1rem, 4vw, 2.5rem) 4rem;
+  background: #202020;
+  box-shadow: 0 0 0 1px #2a2a2a, 0 10px 40px rgba(0, 0, 0, 0.45);
 }
 
 main h2 {

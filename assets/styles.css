@@ -217,7 +217,7 @@ main > ul {
 
 .director img {
   flex: 0 0 auto;
-  width: clamp(7rem, 22vw, 11rem);
+  width: clamp(8.5rem, 26vw, 13.5rem);
   aspect-ratio: 1;
   border-radius: 50%;
   object-fit: cover;

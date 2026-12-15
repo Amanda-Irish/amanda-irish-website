@@ -89,11 +89,8 @@ main > ul {
 }
 
 .lab-logo {
-  width: min(100%, 680px);
-  margin: 0 auto 2.5rem;
-  overflow: hidden;
-  background: #fff;
-  border-radius: 4px;
+  width: min(100%, 560px);
+  margin: 0.5rem auto 2.5rem;
 }
 
 .lab-logo img {
